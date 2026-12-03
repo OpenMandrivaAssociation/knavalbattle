@@ -5,10 +5,10 @@
 Summary:	Battleship game with built-in game server
 Name:		knavalbattle
 Version:	26.08.3
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 License:	GPLv2 and LGPLv2 and GFDL
 Group:		Graphical desktop/KDE
-Url:		https://www.kde.org/applications/games/navalbattle/
+Url:		https://apps.kde.org/knavalbattle/
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/games/knavalbattle/-/archive/%{gitbranch}/knavalbattle-%{gitbranchd}.tar.bz2#/knavalbattle-%{git}.tar.bz2
 %else
