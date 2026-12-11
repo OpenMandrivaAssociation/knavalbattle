@@ -40,6 +40,7 @@ to destroy all ships wins the game.
 %{_bindir}/knavalbattle
 %{_iconsdir}/hicolor/*/apps/knavalbattle.*
 %{_datadir}/applications/org.kde.knavalbattle.desktop
+%{_datadir}/config.kcfg/knavalbattle.kcfg
 %{_datadir}/knavalbattle
 %{_datadir}/metainfo/org.kde.knavalbattle.appdata.xml
 %{_datadir}/qlogging-categories6/knavalbattle.categories
